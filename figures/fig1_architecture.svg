@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1680" viewBox="0 0 1200 840" font-family="Lato, Arial, sans-serif">
+<title>One input beat can fill the outlier queue</title><desc>16 activation–weight pairs arrive together. Both operands determine the precision path.</desc>
+<marker id="a102842" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#102842"/></marker>
+<marker id="a0069ae" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#0069ae"/></marker>
+<marker id="abd4909" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#bd4909"/></marker>
+<marker id="a007760" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#007760"/></marker>
+<rect x="0" y="0" width="1200" height="840" rx="0" fill="#ffffff"/>
+<rect x="48" y="39" width="28" height="5" rx="0" fill="#0069ae"/>
+<text x="90" y="48" font-size="17" fill="#0069ae" font-weight="700" text-anchor="start">OUTLIER-AWARE MAC     /     ARCHITECTURE</text>
+<text x="1152" y="48" font-size="17" fill="#445e73" font-weight="700" text-anchor="end">01   /   04</text>
+<text x="48" y="107" font-size="40" fill="#102842" font-weight="700" text-anchor="start">One input beat can fill the outlier queue</text>
+<text x="48" y="149" font-size="21" fill="#445e73" font-weight="400" text-anchor="start">16 activation–weight pairs arrive together. Both operands determine the precision path.</text>
+<polyline points="48,777 1152,777" fill="none" stroke="#ccdbe5" stroke-width="2" stroke-linejoin="round" />
+<text x="48" y="814" font-size="17" fill="#445e73" font-weight="700" text-anchor="start">Controlled Synthetic Trace</text>
+<text x="1152" y="814" font-size="17" fill="#445e73" font-weight="400" text-anchor="end">Analytical Proxy, not post-synthesis</text>
+<rect x="48" y="330" width="210" height="90" rx="10" fill="#102842"/>
+<text x="153.0" y="367" font-size="21" fill="#ffffff" font-weight="700" text-anchor="middle">(act, wt) × 16</text>
+<text x="153.0" y="396" font-size="17" fill="#ffffff" font-weight="400" text-anchor="middle">valid / ready</text>
+<rect x="303" y="330" width="220" height="90" rx="10" fill="#102842"/>
+<text x="413.0" y="367" font-size="21" fill="#ffffff" font-weight="700" text-anchor="middle">Outlier detector</text>
+<text x="413.0" y="396" font-size="17" fill="#ffffff" font-weight="400" text-anchor="middle">check both codes</text>
+<rect x="588" y="196" width="275" height="90" rx="10" fill="#0069ae"/>
+<text x="725.5" y="233" font-size="21" fill="#ffffff" font-weight="700" text-anchor="middle">INT4 MAC array</text>
+<text x="725.5" y="262" font-size="17" fill="#ffffff" font-weight="400" text-anchor="middle">16 lanes  ·  normal pairs</text>
+<rect x="588" y="404" width="190" height="90" rx="10" fill="#bd4909"/>
+<text x="683.0" y="441" font-size="21" fill="#ffffff" font-weight="700" text-anchor="middle">Pending beat</text>
+<text x="683.0" y="470" font-size="17" fill="#ffffff" font-weight="400" text-anchor="middle">retain unissued</text>
+<rect x="588" y="550" width="190" height="90" rx="10" fill="#bd4909"/>
+<text x="683.0" y="587" font-size="21" fill="#ffffff" font-weight="700" text-anchor="middle">Outlier FIFO</text>
+<text x="683.0" y="616" font-size="17" fill="#ffffff" font-weight="400" text-anchor="middle">2–32 pairs</text>
+<rect x="864" y="550" width="288" height="90" rx="10" fill="#bd4909"/>
+<text x="1008.0" y="587" font-size="21" fill="#ffffff" font-weight="700" text-anchor="middle">INT8 MAC pool</text>
+<text x="1008.0" y="616" font-size="17" fill="#ffffff" font-weight="400" text-anchor="middle">1, 2, 4 or 8 lanes</text>
+<rect x="914" y="270" width="238" height="90" rx="10" fill="#102842"/>
+<text x="1033.0" y="307" font-size="21" fill="#ffffff" font-weight="700" text-anchor="middle">Tag / scale reorder</text>
+<text x="1033.0" y="336" font-size="17" fill="#ffffff" font-weight="400" text-anchor="middle">accumulator  ·  48-bit Y</text>
+<polyline points="258,375 303,375" fill="none" stroke="#102842" stroke-width="3" stroke-linejoin="round"  marker-end="url(#a102842)"/>
+<polyline points="413,330 413,241 588,241" fill="none" stroke="#0069ae" stroke-width="3" stroke-linejoin="round"  marker-end="url(#a0069ae)"/>
+<text x="394" y="218" font-size="18" fill="#0069ae" font-weight="700" text-anchor="start">Both in [−7, 7]</text>
+<polyline points="523,375 554,375 554,449 588,449" fill="none" stroke="#bd4909" stroke-width="3" stroke-linejoin="round"  marker-end="url(#abd4909)"/>
+<polyline points="863,241 1033,241 1033,270" fill="none" stroke="#0069ae" stroke-width="3" stroke-linejoin="round"  marker-end="url(#a0069ae)"/>
+<polyline points="683,494 683,550" fill="none" stroke="#bd4909" stroke-width="3" stroke-linejoin="round"  marker-end="url(#abd4909)"/>
+<polyline points="778,595 864,595" fill="none" stroke="#bd4909" stroke-width="3" stroke-linejoin="round"  marker-end="url(#abd4909)"/>
+<polyline points="1033,550 1033,360" fill="none" stroke="#bd4909" stroke-width="3" stroke-linejoin="round"  marker-end="url(#abd4909)"/>
+<polyline points="778,449 933,449 933,550" fill="none" stroke="#007760" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#a007760)"/>
+<text x="806" y="427" font-size="18" fill="#007760" font-weight="700" text-anchor="start">Direct bypass</text>
+<text x="1051" y="467" font-size="17" fill="#bd4909" font-weight="700" text-anchor="start">Tagged</text>
+<text x="1051" y="489" font-size="17" fill="#bd4909" font-weight="700" text-anchor="start">products</text>
+<polyline points="1152,315 1173,315 1173,192 1033,192" fill="none" stroke="#102842" stroke-width="3" stroke-linejoin="round"  marker-end="url(#a102842)"/>
+<text x="1021" y="198" font-size="18" fill="#102842" font-weight="700" text-anchor="end">(token, Y)</text>
+<polyline points="588,595 152,595 152,420" fill="none" stroke="#007760" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#a007760)"/>
+<polyline points="588,478 545,478 545,595" fill="none" stroke="#007760" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 5" marker-end="url(#a007760)"/>
+<text x="184" y="548" font-size="22" fill="#007760" font-weight="700" text-anchor="start">Backpressure</text>
+<text x="184" y="575" font-size="18" fill="#445e73" font-weight="400" text-anchor="start">Hold input until pending lanes drain.</text>
+<rect x="48" y="675" width="1104" height="77" rx="8" fill="#edf3f7"/>
+<text x="70" y="707" font-size="22" fill="#102842" font-weight="700" text-anchor="start">Queue first.  Direct bypass sends pending pairs to idle INT8 lanes.</text>
+<text x="70" y="735" font-size="19" fill="#445e73" font-weight="400" text-anchor="start">The accumulator merges matching tags, aligns group scales and retires groups in order.</text>
+</svg>

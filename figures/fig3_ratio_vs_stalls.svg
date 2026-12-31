@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1680" viewBox="0 0 1200 840" font-family="Lato, Arial, sans-serif">
+<title>At 10%, a token burst cuts throughput by 37.83%</title><desc>token_burst  /  2 INT8 MACs  /  FIFO depth 4  /  G = 128  /  Bypass off  /  16 tokens</desc>
+<marker id="a102842" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#102842"/></marker>
+<marker id="a0069ae" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#0069ae"/></marker>
+<marker id="abd4909" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#bd4909"/></marker>
+<marker id="a007760" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#007760"/></marker>
+<rect x="0" y="0" width="1200" height="840" rx="0" fill="#ffffff"/>
+<rect x="48" y="39" width="28" height="5" rx="0" fill="#0069ae"/>
+<text x="90" y="48" font-size="17" fill="#0069ae" font-weight="700" text-anchor="start">OUTLIER-AWARE MAC     /     PERFORMANCE</text>
+<text x="1152" y="48" font-size="17" fill="#445e73" font-weight="700" text-anchor="end">03   /   04</text>
+<text x="48" y="107" font-size="40" fill="#102842" font-weight="700" text-anchor="start">At 10%, a token burst cuts throughput by 37.83%</text>
+<text x="48" y="149" font-size="21" fill="#445e73" font-weight="400" text-anchor="start">token_burst  /  2 INT8 MACs  /  FIFO depth 4  /  G = 128  /  Bypass off  /  16 tokens</text>
+<polyline points="48,777 1152,777" fill="none" stroke="#ccdbe5" stroke-width="2" stroke-linejoin="round" />
+<text x="48" y="814" font-size="17" fill="#445e73" font-weight="700" text-anchor="start">Controlled Synthetic Trace</text>
+<text x="1152" y="814" font-size="17" fill="#445e73" font-weight="400" text-anchor="end">Analytical Proxy, not post-synthesis</text>
+<circle cx="65" cy="192" r="7" fill="#0069ae"/>
+<text x="83" y="199" font-size="19" fill="#0069ae" font-weight="700" text-anchor="start">Distributed</text>
+<rect x="271" y="185" width="14" height="14" rx="1" fill="#bd4909"/>
+<text x="296" y="199" font-size="19" fill="#bd4909" font-weight="700" text-anchor="start">Clustered</text>
+<text x="1152" y="199" font-size="18" fill="#445e73" font-weight="400" text-anchor="end">Horizontal axis: target outlier ratio (categorical)</text>
+<text x="55" y="250" font-size="22" fill="#102842" font-weight="700" text-anchor="start">Throughput  /  pairs per cycle</text>
+<polyline points="110,484 570,484" fill="none" stroke="#ccdbe5" stroke-width="1.5" stroke-linejoin="round" />
+<text x="98" y="490" font-size="16" fill="#445e73" font-weight="400" text-anchor="end">0</text>
+<polyline points="110,434 570,434" fill="none" stroke="#ccdbe5" stroke-width="1.5" stroke-linejoin="round" />
+<text x="98" y="440" font-size="16" fill="#445e73" font-weight="400" text-anchor="end">4</text>
+<polyline points="110,384 570,384" fill="none" stroke="#ccdbe5" stroke-width="1.5" stroke-linejoin="round" />
+<text x="98" y="390" font-size="16" fill="#445e73" font-weight="400" text-anchor="end">8</text>
+<polyline points="110,334 570,334" fill="none" stroke="#ccdbe5" stroke-width="1.5" stroke-linejoin="round" />
+<text x="98" y="340" font-size="16" fill="#445e73" font-weight="400" text-anchor="end">12</text>
+<polyline points="110,284 570,284" fill="none" stroke="#ccdbe5" stroke-width="1.5" stroke-linejoin="round" />
+<text x="98" y="290" font-size="16" fill="#445e73" font-weight="400" text-anchor="end">16</text>
+<text x="120" y="514" font-size="17" fill="#102842" font-weight="400" text-anchor="middle">0.5%</text>
+<text x="208" y="514" font-size="17" fill="#102842" font-weight="400" text-anchor="middle">1%</text>
+<text x="296" y="514" font-size="17" fill="#102842" font-weight="400" text-anchor="middle">2%</text>
+<text x="384" y="514" font-size="17" fill="#102842" font-weight="400" text-anchor="middle">5%</text>
+<text x="472" y="514" font-size="17" fill="#102842" font-weight="700" text-anchor="middle">10%</text>
+<text x="560" y="514" font-size="17" fill="#102842" font-weight="400" text-anchor="middle">20%</text>
+<polyline points="120,290.06060606060606 208,290.06060606060606 296,290.06060606060606 384,292.95522388059703 472,295.7647058823529 560,364.16383850204795" fill="none" stroke="#0069ae" stroke-width="3.5" stroke-linejoin="round" />
+<circle cx="120" cy="290.06060606060606" r="6" fill="#0069ae"/>
+<circle cx="208" cy="290.06060606060606" r="6" fill="#0069ae"/>
+<circle cx="296" cy="290.06060606060606" r="6" fill="#0069ae"/>
+<circle cx="384" cy="292.95522388059703" r="6" fill="#0069ae"/>
+<circle cx="472" cy="295.7647058823529" r="6" fill="#0069ae"/>
+<circle cx="560" cy="364.16383850204795" r="6" fill="#0069ae"/>
+<polyline points="120,292.95522388059703 208,299.1624548736462 296,309.85034013605446 384,336.8735632183908 472,366.97142857142853 560,401.3193379087606" fill="none" stroke="#bd4909" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<rect x="114" y="286.95522388059703" width="12" height="12" rx="1" fill="#bd4909"/>
+<rect x="202" y="293.1624548736462" width="12" height="12" rx="1" fill="#bd4909"/>
+<rect x="290" y="303.85034013605446" width="12" height="12" rx="1" fill="#bd4909"/>
+<rect x="378" y="330.8735632183908" width="12" height="12" rx="1" fill="#bd4909"/>
+<rect x="466" y="360.97142857142853" width="12" height="12" rx="1" fill="#bd4909"/>
+<rect x="554" y="395.3193379087606" width="12" height="12" rx="1" fill="#bd4909"/>
+<text x="621" y="250" font-size="22" fill="#102842" font-weight="700" text-anchor="start">FIFO stall cycles</text>
+<polyline points="676,484 1136,484" fill="none" stroke="#ccdbe5" stroke-width="1.5" stroke-linejoin="round" />
+<text x="664" y="490" font-size="16" fill="#445e73" font-weight="400" text-anchor="end">0</text>
+<polyline points="676,434 1136,434" fill="none" stroke="#ccdbe5" stroke-width="1.5" stroke-linejoin="round" />
+<text x="664" y="440" font-size="16" fill="#445e73" font-weight="400" text-anchor="end">400</text>
+<polyline points="676,384 1136,384" fill="none" stroke="#ccdbe5" stroke-width="1.5" stroke-linejoin="round" />
+<text x="664" y="390" font-size="16" fill="#445e73" font-weight="400" text-anchor="end">800</text>
+<polyline points="676,334 1136,334" fill="none" stroke="#ccdbe5" stroke-width="1.5" stroke-linejoin="round" />
+<text x="664" y="340" font-size="16" fill="#445e73" font-weight="400" text-anchor="end">1,200</text>
+<polyline points="676,284 1136,284" fill="none" stroke="#ccdbe5" stroke-width="1.5" stroke-linejoin="round" />
+<text x="664" y="290" font-size="16" fill="#445e73" font-weight="400" text-anchor="end">1,600</text>
+<text x="686" y="514" font-size="17" fill="#102842" font-weight="400" text-anchor="middle">0.5%</text>
+<text x="774" y="514" font-size="17" fill="#102842" font-weight="400" text-anchor="middle">1%</text>
+<text x="862" y="514" font-size="17" fill="#102842" font-weight="400" text-anchor="middle">2%</text>
+<text x="950" y="514" font-size="17" fill="#102842" font-weight="400" text-anchor="middle">5%</text>
+<text x="1038" y="514" font-size="17" fill="#102842" font-weight="700" text-anchor="middle">10%</text>
+<text x="1126" y="514" font-size="17" fill="#102842" font-weight="400" text-anchor="middle">20%</text>
+<polyline points="686,484.0 774,484.0 862,484.0 950,484.0 1038,484.0 1126,410.0" fill="none" stroke="#0069ae" stroke-width="3.5" stroke-linejoin="round" />
+<circle cx="686" cy="484.0" r="6" fill="#0069ae"/>
+<circle cx="774" cy="484.0" r="6" fill="#0069ae"/>
+<circle cx="862" cy="484.0" r="6" fill="#0069ae"/>
+<circle cx="950" cy="484.0" r="6" fill="#0069ae"/>
+<circle cx="1038" cy="484.0" r="6" fill="#0069ae"/>
+<circle cx="1126" cy="410.0" r="6" fill="#0069ae"/>
+<polyline points="686,482.0 774,477.5 862,469.0 950,442.0 1038,397.25 1126,306.375" fill="none" stroke="#bd4909" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<rect x="680" y="476.0" width="12" height="12" rx="1" fill="#bd4909"/>
+<rect x="768" y="471.5" width="12" height="12" rx="1" fill="#bd4909"/>
+<rect x="856" y="463.0" width="12" height="12" rx="1" fill="#bd4909"/>
+<rect x="944" y="436.0" width="12" height="12" rx="1" fill="#bd4909"/>
+<rect x="1032" y="391.25" width="12" height="12" rx="1" fill="#bd4909"/>
+<rect x="1120" y="300.375" width="12" height="12" rx="1" fill="#bd4909"/>
+<text x="48" y="560" font-size="20" fill="#102842" font-weight="700" text-anchor="start">10%    Distributed → Clustered     |     15.06 → 9.36 pairs/cycle     |     0 → 694 stalls     |     60 → 30 wait cycles</text>
+<rect x="48" y="596" width="1104" height="157" rx="8" fill="#102842"/>
+<text x="72" y="635" font-size="28" fill="#ffffff" font-weight="700" text-anchor="start">16× deeper FIFO, 0% throughput change</text>
+<text x="72" y="673" font-size="18" fill="#cbe2f0" font-weight="400" text-anchor="start">Separate case    /    intra_group    /    Distributed    /    20%    /    1 INT8 MAC    /    G = 64    /    Bypass off</text>
+<text x="72" y="719" font-size="21" fill="#ffffff" font-weight="700" text-anchor="start">Depth 2 → 32     |     Stalls 2,205 → 1,725     |     Wait 105 → 555     |     4.9039 pairs/cycle in both</text>
+</svg>
